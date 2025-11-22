@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Ondoku Life//Daily Reminder//JP
+BEGIN:VEVENT
+DTSTART:20250101T070000
+DTEND:20250101T070500
+RRULE:FREQ=DAILY
+SUMMARY:音読生活
+DESCRIPTION:今日も5分だけ音読しましょう。\nここから音読生活を開けます → https://www.ondoku-life.com/
+CATEGORIES:OndokuReminder
+URL:https://www.ondoku-life.com/
+LOCATION:https://www.ondoku-life.com/
+END:VEVENT
+END:VCALENDAR
